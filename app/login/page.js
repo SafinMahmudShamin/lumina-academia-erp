@@ -21,7 +21,7 @@ export default function LoginPage() {
             Welcome Back
           </h1>
           <p className="text-sm font-medium text-gray-500 dark:text-gray-400">
-            Sign in to manage your PlayCode Academy workspace
+            Sign in to manage your Lumina Academia workspace
           </p>
         </div>
 
@@ -50,7 +50,7 @@ export default function LoginPage() {
       </div>
 
       <footer className="absolute bottom-8 text-[10px] font-bold uppercase tracking-[0.2em] text-gray-400">
-        &copy; {new Date().getFullYear()} PlayCode CRM Engine &bull; Vers. 1.0.4-β
+        &copy; {new Date().getFullYear()} Lumina ERP Engine &bull; Vers. 1.0.4-β
       </footer>
     </main>
   );

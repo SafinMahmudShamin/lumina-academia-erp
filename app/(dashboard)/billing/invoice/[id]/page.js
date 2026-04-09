@@ -308,8 +308,8 @@ export default function InvoiceDetailPage() {
             <div style={{ flex: 1, minWidth: '300px' }}>
               <p className="text-[11px] font-bold uppercase tracking-[0.3em]" style={{ color: '#64748B' }}>From</p>
               <div className="space-y-1">
-                <h3 className="text-2xl font-bold" style={{ color: '#1E293B' }}>PlayCode Academy</h3>
-                <p className="text-sm font-semibold" style={{ color: '#6C35DE' }}>Building the Future of Code</p>
+                <h3 className="text-2xl font-bold" style={{ color: '#1E293B' }}>Lumina Academia</h3>
+                <p className="text-sm font-semibold" style={{ color: '#6C35DE' }}>Advanced AI-Driven Education Management</p>
                 <div className="pt-2 text-sm leading-[1.8] font-medium" style={{ color: '#64748B' }}>
                   <p><span style={{ color: '#94A3B8' }}>Address:</span> Academy Heights, Suite 100</p>
                   <p><span style={{ color: '#94A3B8' }}>Email:</span> playcodeacademyofficial@gmail.com</p>
@@ -495,7 +495,7 @@ export default function InvoiceDetailPage() {
           <div className="mt-6 p-6 rounded-2xl" style={{ backgroundColor: '#F8FAFC' }}>
             <h4 className="font-bold mb-2" style={{ color: '#1E293B' }}>Notes</h4>
             <p className="text-sm leading-relaxed" style={{ color: '#64748B' }}>
-              Thank you for choosing PlayCode Academy! Contact us at playcodeacademyofficial@gmail.com
+              Thank you for choosing Lumina Academia! Contact us at playcodeacademyofficial@gmail.com
             </p>
           </div>
         </div>
@@ -503,7 +503,7 @@ export default function InvoiceDetailPage() {
         {/* Footer - Standardized Alignment Padding */}
         <div className="px-10 md:px-20 py-8 text-center border-t" style={{ backgroundColor: '#F8FAFC', borderTopColor: '#E2E8F0' }}>
           <p className="text-sm" style={{ color: '#64748B' }}>Computer-generated invoice. No signature required.</p>
-          <p className="text-sm mt-2" style={{ color: '#94A3B8' }}>PlayCode Academy © 2026</p>
+          <p className="text-sm mt-2" style={{ color: '#94A3B8' }}>Lumina Academia © 2026</p>
         </div>
       </div>
     </div>

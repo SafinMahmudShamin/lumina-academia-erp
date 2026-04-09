@@ -17,8 +17,8 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata = {
-  title: "PlayCode Academy ERP",
-  description: "High-performance Edu-Tech CRM & ERP system",
+  title: "Lumina Academia ERP",
+  description: "Advanced AI-Driven Education Management & CRM System",
   icons: {
     icon: "/icon.png",
   },

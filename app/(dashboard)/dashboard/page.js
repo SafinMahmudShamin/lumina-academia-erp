@@ -62,7 +62,7 @@ export default function DashboardPage() {
       <div className="flex items-center justify-between">
         <div>
           <h1 className="text-2xl md:text-3xl font-bold text-[#1E293B]">Dashboard Overview</h1>
-          <p className="text-[#64748B] mt-1 text-sm md:text-base">Welcome back! Here's what's happening with PlayCode Academy today.</p>
+          <p className="text-[#64748B] mt-1 text-sm md:text-base">Welcome back! Here's what's happening with Lumina Academia today.</p>
         </div>
         <div className="hidden md:block">
           <div className="px-4 py-2 bg-white border border-[#E2E8F0]/50 rounded-xl text-xs font-semibold text-[#64748B] shadow-sm flex items-center gap-2">
